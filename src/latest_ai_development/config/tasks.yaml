@@ -1,0 +1,9 @@
+research_task:
+  description: "Research and gather information about the latest AI trends, tools, and papers."
+  expected_output: "A list of the top 5 most impactful AI developments in the past month."
+  agent: researcher
+
+reporting_task:
+  description: "Create a report based on the research findings in a human-friendly tone."
+  expected_output: "A markdown report summarizing the key AI developments."
+  agent: reporting_analyst
